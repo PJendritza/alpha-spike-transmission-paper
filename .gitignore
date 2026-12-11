@@ -1,0 +1,12 @@
+# Local recording inputs, pools and dependencies
+/data/*
+!/data/README.md
+/ext/*
+!/ext/README.md
+*.mat
+*.lf.bin
+
+# Figure exports and MATLAB editor artifacts
+/figures/
+*.asv
+*.m~
